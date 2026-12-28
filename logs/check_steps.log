@@ -1,0 +1,15 @@
+Lemma 3: 138500 cases (h <= 11), 26 of them the exception: ok
+Lemma 4: random graphs on 5..10 vertices, number of cases by s: {1: 1280, 2: 971, 3: 12} ok
+Lemma 12(b): routes for 14252 pairs in ladders (r = 5..11) and 190012 in rings (r = 3..7): ok
+8.5 packing with N = 2m + (k-1)/2: every order of choices succeeds, 2028 cases (m <= 14): ok
+8.5 packing with N = 2m + 1: every order of choices succeeds, 2028 cases (m <= 14): ok
+8.2 packing: 14404 random states without room: ok
+8.4 separator: 400 random near-trees: ok
+constants: 26 inequalities for 6 values of epsilon: ok
+Corollary 2: lower bound arithmetic for 4 <= k <= 3000: ok
+(t-1)(k-1)+1 equals the four values R(C_k,K_t) quoted in arXiv 2606.11174: ok
+control, has to fail: Lemma 3 without its exception -> "Lemma 3 at h=6 r=3 l=2": ok
+control, has to fail: Lemma 4 with 3s+3 instead of 3s+1 -> "Lemma 4 at s=1": ok
+control, has to fail: rings, always the same way round -> "route: too few pieces with a path of variable length": ok
+control, has to fail: 8.5 packing with N = 2m -> "packing in 8.5 at m=1 k=3 [2]": ok
+ALL CHECKS PASSED
